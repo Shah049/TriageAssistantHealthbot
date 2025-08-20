@@ -1,0 +1,20 @@
+/* static/styles.css */
+.chat-container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+.chat-message-user {
+    background-color: #DCF8C6;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    text-align: right;
+}
+.chat-message-assistant {
+    background-color: #f1f0f0;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    text-align: left;
+}
